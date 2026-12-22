@@ -1,12 +1,20 @@
 # Sayandeep Ghosh
 
-I build AI tools for the web and Android, experiment with market forecasting, and study the Riemann Hypothesis through reproducible computations.
+I build tools for searching documents, querying data, and learning on the web and Android.
 
-[Portfolio](https://sayandeepghosh.github.io/)
+[Portfolio](https://sayandeepghosh.github.io/) · [Open-source pull requests](https://github.com/pulls?q=is%3Apr+author%3ASayandeepghosh+-user%3ASayandeepghosh)
 
-## Selected projects
+## Open-source contributions
 
-- **[AI Doubt Solver](https://github.com/Sayandeepghosh/AI-DoubtSolver-App)** lets students photograph or dictate a question and get a step-by-step explanation. I built the Android app with Kotlin and Jetpack Compose and the API with FastAPI.
-- **[AI Stock Predictor](https://github.com/Sayandeepghosh/ai_stock_predictor)** brings price charts, technical indicators, and forecasting experiments together in a React and FastAPI app.
-- **[Riemann Hypothesis research](https://github.com/Sayandeepghosh/riemann-hypothesis)** documents my derivations, numerical tests, and failed approaches so others can check the results.
-- **[Quantum Trading Bot](https://github.com/Sayandeepghosh/quantum-trading-bot)** is an educational project for exploring momentum, mean reversion, and risk controls in automated trading.
+I’ve submitted pull requests to [ClickHouse](https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+author%3ASayandeepghosh) to address [precision loss in numerical calculations](https://github.com/ClickHouse/ClickHouse/pull/145257) and [incorrect edit distances for arrays with repeated elements](https://github.com/ClickHouse/ClickHouse/pull/145253).
+
+## Featured projects
+
+- **[OmniDocs](https://github.com/Sayandeepghosh/omnidocs-rag)** searches documents and links answers to the passages that support them.
+- **[InsightFlow](https://github.com/Sayandeepghosh/insightflow-bi)** turns plain-language questions into SQL and checks that queries are read-only before running them on SQLite.
+- **[AI Doubt Solver](https://github.com/Sayandeepghosh/AI-DoubtSolver-App)** lets students photograph or dictate a question on Android and get a step-by-step explanation.
+
+## Side projects
+
+- **[Aster](https://github.com/Sayandeepghosh/aster-browser)** is a Chromium browser with vertical tabs, separate workspaces, and side-by-side browsing.
+- **[Abhyas](https://sayandeepghosh.github.io/abhyas/)** is an installable study app for the UPSC Prelims and Mains exams.
