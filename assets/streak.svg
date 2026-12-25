@@ -40,17 +40,17 @@
 </text>
 
 <text x="75" y="94" class="value"
-      text-anchor="middle">2</text>
+      text-anchor="middle">4</text>
 <text x="75" y="119" class="label"
       text-anchor="middle">Current streak</text>
 
 <text x="325" y="94" class="value"
-      text-anchor="middle">3</text>
+      text-anchor="middle">4</text>
 <text x="325" y="119" class="label"
       text-anchor="middle">Longest streak</text>
 
 <text x="560" y="94" class="value"
-      text-anchor="middle">169</text>
+      text-anchor="middle">217</text>
 <text x="560" y="119" class="label"
       text-anchor="middle">Last 12 months</text>
 
