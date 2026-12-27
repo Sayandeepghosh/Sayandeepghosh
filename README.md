@@ -6,10 +6,11 @@ I build tools for searching documents, querying data, and learning on the web an
 
 ## Open-source contributions
 
-I’ve submitted pull requests to [ClickHouse](https://github.com/ClickHouse/ClickHouse/pulls?q=is%3Apr+author%3ASayandeepghosh) to address [precision loss in numerical calculations](https://github.com/ClickHouse/ClickHouse/pull/145257) and [incorrect edit distances for arrays with repeated elements](https://github.com/ClickHouse/ClickHouse/pull/145253).
+ClickHouse merged my [change to push string Top-K thresholds into Vortex scans](https://github.com/ClickHouse/ClickHouse/pull/145814). I’ve also submitted fixes for [precision loss in numerical calculations](https://github.com/ClickHouse/ClickHouse/pull/145257) and [edit distances for arrays with repeated elements](https://github.com/ClickHouse/ClickHouse/pull/145253).
 
 ## Featured projects
 
+- **[LazyLadder](https://github.com/Sayandeepghosh/codeforces-ladder)** builds a Codeforces practice ladder around your rating and weakest topics. [Try the trainer](https://sayandeepghosh.github.io/codeforces-ladder/) or [browse 34 interactive lessons](https://sayandeepghosh.github.io/codeforces-ladder/#/learn).
 - **[OmniDocs](https://github.com/Sayandeepghosh/omnidocs-rag)** searches documents and links answers to the passages that support them.
 - **[InsightFlow](https://github.com/Sayandeepghosh/insightflow-bi)** turns plain-language questions into SQL and checks that queries are read-only before running them on SQLite.
 - **[AI Doubt Solver](https://github.com/Sayandeepghosh/AI-DoubtSolver-App)** lets students photograph or dictate a question on Android and get a step-by-step explanation.
