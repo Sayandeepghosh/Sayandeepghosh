@@ -11,6 +11,7 @@ ClickHouse merged my [change to push string Top-K thresholds into Vortex scans](
 ## Featured projects
 
 - **[LazyLadder](https://github.com/Sayandeepghosh/codeforces-ladder)** builds a Codeforces practice ladder around your rating and weakest topics. [Try the trainer](https://sayandeepghosh.github.io/codeforces-ladder/) or [browse 34 interactive lessons](https://sayandeepghosh.github.io/codeforces-ladder/#/learn).
+  **Quick challenge** · Looking for the first 7 in [2, 7, 7, 9]? Why keep searching after finding a 7? [Step through the animation](https://sayandeepghosh.github.io/codeforces-ladder/#/learn/binary) and try the two questions.
 - **[OmniDocs](https://github.com/Sayandeepghosh/omnidocs-rag)** searches documents and links answers to the passages that support them.
 - **[InsightFlow](https://github.com/Sayandeepghosh/insightflow-bi)** turns plain-language questions into SQL and checks that queries are read-only before running them on SQLite.
 - **[AI Doubt Solver](https://github.com/Sayandeepghosh/AI-DoubtSolver-App)** lets students photograph or dictate a question on Android and get a step-by-step explanation.
